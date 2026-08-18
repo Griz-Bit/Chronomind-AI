@@ -219,7 +219,7 @@ def chat_page() -> rx.Component:
             action_bar(),
             
             rx.audio(
-                url=ChatState.audio_url,
+                src=ChatState.audio_url,
                 playing=ChatState.is_playing,
                 on_ended=ChatState.reset_audio_state,
                 height="0px",
@@ -235,12 +235,6 @@ def chat_page() -> rx.Component:
     )
 
 app = rx.App(
-    theme=rx.theme(
-        appearance="dark",  
-        accent_color="amber",
-        gray_color="slate",
-        radius="medium",
-    ),
     stylesheets=["theme.css"],
 )
 init_db()
