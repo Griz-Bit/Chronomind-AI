@@ -7,28 +7,40 @@ The vision for Chronomind is a fully privatized and digitally secure offline sec
 # How to Run the App
 
 ## 1. Clone the Repository & Set Up Environment
+```
 git clone <YOUR-GITHUB-REPO-URL>
 cd <YOUR-REPO-FOLDER>
+```
 
 ### Create and activate virtual environment
+```
 python -m venv venv
+```
 
 ### On macOS/Linux:
+```
 source venv/bin/activate
+```
 
 ### On Windows:
+```
 venv\Scripts\activate
+```
 
 ### Install dependencies
+```
 pip install -r requirements.txt
+```
 
 ## 2. Configure Environment Variables
 Create a `.env` file in the root directory with your AWS and CockroachDB credentials:
 
+```
 ACCESS_KEY=your_aws_access_key
 SECRET_ACCESS_KEY=your_aws_secret_key
 AWS_REGION=your_aws_region (i.e. ap-northeast-1)
 CONNECTION_URI=your_cockroachdb_connection_uri
+```
 
 ## 3. Launch the App
 reflex run
